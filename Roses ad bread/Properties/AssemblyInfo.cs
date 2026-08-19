@@ -5,11 +5,11 @@ using System.Runtime.InteropServices;
 // La información general de un ensamblado se controla mediante el siguiente 
 // conjunto de atributos. Cambie estos valores de atributo para modificar la información
 // asociada con un ensamblado.
-[assembly: AssemblyTitle("PruebaparaAlma")]
+[assembly: AssemblyTitle("Roses ad bread")]
 [assembly: AssemblyDescription("")]
 [assembly: AssemblyConfiguration("")]
 [assembly: AssemblyCompany("")]
-[assembly: AssemblyProduct("PruebaparaAlma")]
+[assembly: AssemblyProduct("Roses ad bread")]
 [assembly: AssemblyCopyright("Copyright ©  2026")]
 [assembly: AssemblyTrademark("")]
 [assembly: AssemblyCulture("")]
@@ -20,7 +20,7 @@ using System.Runtime.InteropServices;
 [assembly: ComVisible(false)]
 
 // El siguiente GUID sirve como id. de typelib si este proyecto se expone a COM.
-[assembly: Guid("5d33ddcb-ce15-4a69-8975-c0e94b4d6fcf")]
+[assembly: Guid("b0e97a3e-bdde-4de1-bea9-d266e76c0b60")]
 
 // La información de versión de un ensamblado consta de los cuatro valores siguientes:
 //
